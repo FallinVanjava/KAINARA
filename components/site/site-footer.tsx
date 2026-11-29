@@ -23,6 +23,29 @@ export function SiteFooter() {
             <p className="max-w-sm text-sm leading-relaxed text-[#7A3A3A] dark:text-[#D9C3B5]">
               Platform edukasi dan eksplorasi motif kain tapis Lampung. Menghubungkan tradisi luhur tapis dengan teknologi pencocokan skintone dan rekomendasi outfit busana modern.
             </p>
+            <a
+              href="https://www.instagram.com/kainaraindonesia_?bqrl=ZDNlZDc0MzIxNw=="
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Kunjungi Instagram Kainara Indonesia"
+              className="inline-flex items-center gap-2 text-sm font-medium text-[#96640F] transition-colors hover:text-[#6D0F0F] dark:text-[#E8C36A] dark:hover:text-white"
+            >
+              <svg
+                className="size-4 shrink-0"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+              </svg>
+              <span>Instagram @kainaraindonesia_</span>
+            </a>
           </div>
 
           <div className="space-y-3">

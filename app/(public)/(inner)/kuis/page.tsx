@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 const QUIZ_MOTIFS: MatchingMotif[] = [
   { id: 'jung-sarat', nama: 'Tapis Jung Sarat', gambar_url: '/images/jung sarat.jpg', daerah_asal: 'Menggala' },
   { id: 'raja-medal', nama: 'Tapis Raja Medal', gambar_url: '/images/raja medal.webp', daerah_asal: 'Way Kanan' },
-  { id: 'pucuk-rebung', nama: 'Tapis Pucuk Rebung', gambar_url: '/images/pucukk rebung.jpg', daerah_asal: 'Kalianda' },
+  { id: 'pucuk-rebung', nama: 'Tapis Pucuk Rebung', gambar_url: '/images/pucuk rebung.jpg', daerah_asal: 'Kalianda' },
   { id: 'inuh', nama: 'Tapis Inuh', gambar_url: '/images/inuh.jpg', daerah_asal: 'Pesisir Barat' },
 ];
 

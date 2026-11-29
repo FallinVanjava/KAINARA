@@ -54,7 +54,7 @@ const EXAMPLE_MOTIFS: ExampleMotif[] = [
     warna: "Merah, Emas & Hitam",
     filosofi:
       "Deretan tunas bambu yang bertingkat menyimbolkan pertumbuhan tiada henti, kelenturan berpikir, dan kerendahan hati.",
-    gambar: "/images/pucukk rebung.jpg",
+    gambar: "/images/pucuk rebung.jpg",
     alt: "Deretan tunas bambu pucuk rebung berwarna emas di atas kain merah.",
   },
   {
@@ -139,13 +139,6 @@ function HeroSection() {
               </a>
             </div>
 
-            <div data-hero-tags className="flex flex-wrap items-center gap-x-5 gap-y-2 pt-1 text-xs font-medium text-[#6B6F77]">
-              <span>Murni edukasi budaya</span>
-              <span aria-hidden="true" className="size-1 rounded-full bg-[#C9A24D]" />
-              <span>Tanpa jual beli</span>
-              <span aria-hidden="true" className="size-1 rounded-full bg-[#C9A24D]" />
-              <span>Kuis interaktif</span>
-            </div>
           </div>
 
           {/* Kolom Kanan: Mockup HP Presisi */}
@@ -406,15 +399,38 @@ function SiteFooterMinimal() {
             <Link href="/kuis" className="hover:text-[#6D0F0F]">
               Halaman Kuis Lengkap
             </Link>
+            <a
+              href="https://www.instagram.com/kainaraindonesia_?bqrl=ZDNlZDc0MzIxNw=="
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Kunjungi Instagram Kainara Indonesia"
+              className="inline-flex items-center gap-1 hover:text-[#6D0F0F]"
+            >
+              <svg
+                className="size-3.5"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+              </svg>
+              <span>Instagram</span>
+            </a>
           </nav>
         </div>
 
         <div className="mt-6 flex flex-col items-center justify-between gap-3 border-t border-[#262525]/8 pt-6 text-[11px] text-[#6B6F77] sm:flex-row">
           <p>
             {/* shortcut: tahun agar prerender stabil; perbarui manual tiap tahun */}
-            &copy; 2026 KAINARA. Murni edukasi budaya, tanpa jual beli maupun transaksi komersial.
+            &copy; 2026 KAINARA. Hanya edukasi budaya dan informasi aplikasi.
           </p>
-          <p>Pelestarian Wastra Tradisional Lampung</p>
+          <p>Develop by Magang Di GH</p>
         </div>
       </div>
     </footer>

@@ -65,12 +65,6 @@ export function LandingMotion() {
           '-=0.45'
         )
         .fromTo(
-          '[data-hero-tags]',
-          { autoAlpha: 0, y: 15 },
-          { autoAlpha: 1, y: 0, duration: 0.55 },
-          '-=0.35'
-        )
-        .fromTo(
           '[data-hero-mockup]',
           { autoAlpha: 0, y: 60, scale: 0.94 },
           {
