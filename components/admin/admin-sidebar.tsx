@@ -26,7 +26,7 @@ export function AdminSidebar({ onNavigate }: AdminSidebarProps) {
   const pathname = usePathname();
 
   return (
-    <aside className="flex h-full w-[260px] flex-col border-r border-[#E8D8C8] bg-[#FFF8F0] text-[#5E0F11] p-6 select-none dark:border-[rgba(246,233,220,0.16)] dark:bg-[#2A1415] dark:text-[#F6E9DC]">
+    <aside className="flex h-dvh min-h-0 w-[260px] flex-col overflow-y-auto border-r border-[#E8D8C8] bg-[#FFF8F0] p-6 text-[#5E0F11] select-none dark:border-[rgba(246,233,220,0.16)] dark:bg-[#2A1415] dark:text-[#F6E9DC]">
       {/* Brand & Subtitle */}
       <div className="mb-8">
         <Link

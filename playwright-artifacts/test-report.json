@@ -1,0 +1,110 @@
+[
+  {
+    "step": "1. Buka Halaman Login",
+    "status": "PASS",
+    "details": "https://kainara-web.vercel.app/admin/login",
+    "time": "2026-11-30T07:49:40.916Z"
+  },
+  {
+    "step": "2. Elemen Form Login Terverifikasi",
+    "status": "PASS",
+    "details": "",
+    "time": "2026-11-30T07:49:41.268Z"
+  },
+  {
+    "step": "3. Berhasil Login & Tiba di Dashboard",
+    "status": "PASS",
+    "details": "https://kainara-web.vercel.app/admin",
+    "time": "2026-11-30T07:49:50.841Z"
+  },
+  {
+    "step": "4. Header Dashboard Terverifikasi",
+    "status": "PASS",
+    "details": "Selamat Datang, fadhilgans!",
+    "time": "2026-11-30T07:49:51.187Z"
+  },
+  {
+    "step": "5. KPI \"Total Pengguna\" Tersedia",
+    "status": "PASS",
+    "details": "",
+    "time": "2026-11-30T07:49:51.208Z"
+  },
+  {
+    "step": "5. KPI \"Scan Motif Tapis\" Tersedia",
+    "status": "PASS",
+    "details": "",
+    "time": "2026-11-30T07:49:51.224Z"
+  },
+  {
+    "step": "5. KPI \"Scan Skintone\" Tersedia",
+    "status": "PASS",
+    "details": "",
+    "time": "2026-11-30T07:49:51.236Z"
+  },
+  {
+    "step": "5. KPI \"Koleksi Budaya\" Tersedia",
+    "status": "PASS",
+    "details": "",
+    "time": "2026-11-30T07:49:51.249Z"
+  },
+  {
+    "step": "6. Sidebar Desktop Fixed Position",
+    "status": "PASS",
+    "details": "Top: 0px, Left: 0px (Posisi tetap saat konten di-scroll)",
+    "time": "2026-11-30T07:49:51.884Z"
+  },
+  {
+    "step": "7. Navigasi ke Halaman Motif",
+    "status": "PASS",
+    "details": "https://kainara-web.vercel.app/admin/motif",
+    "time": "2026-11-30T07:49:52.950Z"
+  },
+  {
+    "step": "8. Tabel Koleksi Motif",
+    "status": "PASS",
+    "details": "Memuat 0 baris motif",
+    "time": "2026-11-30T07:49:53.154Z"
+  },
+  {
+    "step": "12. Navigasi ke Halaman Rekomendasi Outfit",
+    "status": "PASS",
+    "details": "https://kainara-web.vercel.app/admin/outfit",
+    "time": "2026-11-30T07:49:53.296Z"
+  },
+  {
+    "step": "13. Tabel Rekomendasi Outfit",
+    "status": "PASS",
+    "details": "Memuat 0 baris busana",
+    "time": "2026-11-30T07:49:53.471Z"
+  },
+  {
+    "step": "15. Navigasi ke Halaman Pengguna",
+    "status": "PASS",
+    "details": "https://kainara-web.vercel.app/admin/pengguna",
+    "time": "2026-11-30T07:49:53.826Z"
+  },
+  {
+    "step": "16. Tabel Data Pengguna",
+    "status": "PASS",
+    "details": "Memuat 0 baris akun pengguna",
+    "time": "2026-11-30T07:49:53.984Z"
+  },
+  {
+    "step": "19. Resize ke Mode Mobile (390x844)",
+    "status": "PASS",
+    "details": "",
+    "time": "2026-11-30T07:49:57.330Z"
+  },
+  {
+    "step": "20. Buka Drawer Menu Navigasi Mobile",
+    "status": "PASS",
+    "details": "",
+    "time": "2026-11-30T07:49:58.228Z"
+  },
+  {
+    "step": "21. Berhasil Logout & Kembali ke Login",
+    "status": "PASS",
+    "details": "https://kainara-web.vercel.app/admin/login",
+    "time": "2026-11-30T07:50:00.754Z"
+  }
+]
