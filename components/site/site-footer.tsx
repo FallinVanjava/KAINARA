@@ -58,11 +58,6 @@ export function SiteFooter() {
                   Katalog Motif Tapis
                 </Link>
               </li>
-              <li>
-                <Link href="/kuis" className="transition-colors hover:text-[#96640F] dark:hover:text-[#E8C36A]">
-                  Kuis Pengetahuan
-                </Link>
-              </li>
             </ul>
           </div>
 

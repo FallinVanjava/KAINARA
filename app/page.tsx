@@ -1,5 +1,4 @@
 import Image from "next/image"
-import Link from "next/link"
 import {
   Camera,
   Download,
@@ -88,6 +87,7 @@ function HeroSection() {
     >
       {/* Background ilustrasi kain Tapis dan Rumah Adat */}
       <div
+        data-hero-parallax-bg
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 z-0 opacity-12"
         style={{
@@ -108,7 +108,7 @@ function HeroSection() {
       <div className="relative z-10 mx-auto flex w-full max-w-6xl flex-1 items-center px-5 py-6 sm:px-8 lg:py-2">
         <div className="grid w-full items-center gap-8 lg:grid-cols-12 lg:gap-10">
           {/* Kolom Kiri: Teks Editorial */}
-          <div className="lg:col-span-6 space-y-4 lg:space-y-5">
+          <div data-hero-parallax-copy className="lg:col-span-6 space-y-4 lg:space-y-5">
             <span data-hero-badge className="inline-flex items-center rounded-full border border-[#C9A24D]/50 bg-[#FCF8F3] px-3.5 py-1 text-[11px] font-bold tracking-[0.08em] text-[#6D0F0F] uppercase">
               APLIKASI EDUKASI TAPIS LAMPUNG
             </span>
@@ -396,9 +396,6 @@ function SiteFooterMinimal() {
             <a href="#kuesioner" className="hover:text-[#6D0F0F]">
               Kuis Motif
             </a>
-            <Link href="/kuis" className="hover:text-[#6D0F0F]">
-              Halaman Kuis Lengkap
-            </Link>
             <a
               href="https://www.instagram.com/kainaraindonesia_?bqrl=ZDNlZDc0MzIxNw=="
               target="_blank"

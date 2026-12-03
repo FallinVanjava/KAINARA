@@ -12,7 +12,7 @@ export function LandingMotion() {
     // 1. Inisialisasi Lenis Smooth Scroll
     const lenis = new Lenis({
       autoRaf: true,
-      duration: 1.2,
+      duration: 0.8,
       smoothWheel: true,
       touchMultiplier: 1.2,
       easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
@@ -38,6 +38,43 @@ export function LandingMotion() {
     const ctx = window.matchMedia('(prefers-reduced-motion: reduce)').matches
       ? null
       : gsap.context(() => {
+      // Parallax kecil di hero memberi kedalaman tanpa menggeser struktur layout.
+      if (window.matchMedia('(min-width: 768px) and (prefers-reduced-motion: no-preference)').matches) {
+        gsap.to('[data-hero-parallax-bg]', {
+          yPercent: 12,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: '#top',
+            start: 'top top',
+            end: 'bottom top',
+            scrub: 0.6,
+          },
+        });
+        gsap.to('[data-hero-parallax-copy]', {
+          y: -28,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: '#top',
+            start: 'top top',
+            end: 'bottom top',
+            scrub: 0.6,
+          },
+        });
+        gsap.to('[data-hero-mockup]', {
+          y: 42,
+          rotateY: -5,
+          transformPerspective: 900,
+          transformOrigin: 'center center',
+          ease: 'none',
+          scrollTrigger: {
+            trigger: '#top',
+            start: 'top top',
+            end: 'bottom top',
+            scrub: 0.6,
+          },
+        });
+      }
+
       // Timeline Masuk Hero (berjalan saat halaman dibuka)
       const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
 
@@ -116,12 +153,12 @@ export function LandingMotion() {
         {
           autoAlpha: 1,
           y: 0,
-          duration: 0.7,
-          stagger: 0.15,
+          duration: 0.45,
+          stagger: 0.05,
           ease: 'power2.out',
           scrollTrigger: {
-            trigger: '#fitur-aplikasi',
-            start: 'top 75%',
+            trigger: '#galeri-motif',
+            start: 'top 95%',
             once: true,
           },
         }

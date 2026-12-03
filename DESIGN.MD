@@ -155,7 +155,16 @@ Hover: gambar zoom 1.03 halus + judul berubah emas tua. Seluruh kartu adalah sat
 
 ### 7.1 Beranda `/`
 
-Hero memakai komponen **SketchCityHero** apa adanya (jangan ubah tata letak komponen; tema warna lewat `kainara-hero.css`, pembungkus `kainara-hero.tsx`).
+Hero memakai komponen **SketchCityHero** apa adanya (jangan ubah tata letak komponen; tema warna lewat `kainara-hero.css`, pembungkus `kainara-hero.tsx`). Parallax hero diterapkan lewat pembungkus luar, bukan dengan mengubah struktur internal komponen.
+
+**Pengecualian gerak untuk hero beranda.** Hero boleh memakai parallax ringan agar mockup handphone dan latar terasa punya kedalaman 3D. Ini pengecualian khusus Bagian 7.1 terhadap larangan parallax di Bagian 9, dan hanya berlaku di hero beranda. Alasan: mockup handphone adalah fokus utama halaman, jadi lapisan latar, handphone, dan teks bergerak dengan kecepatan berbeda untuk menegaskan hierarki dan memberi kesan kain yang berlapis. Aturan:
+
+- Parallax hanya di hero beranda, tidak di section lain.
+- Kecepatan lapisan: latar paling lambat, handphone sedang, teks hero paling cepat. Selisih dibuat halus, bukan dramatis.
+- Di layar kecil atau perangkat lambat, parallax dikurangi atau dimatikan agar tidak mengganggu performa dan kenyamanan.
+- `prefers-reduced-motion: reduce` mematikan parallax sepenuhnya.
+- Jangan menambah efek lain di hero (blur, glow, atau animasi berulang) hanya untuk memperkuat kesan 3D.
+- Dial gerak hero: **MOTION 3 (Bold)**. Section lain tetap mengikuti aturan gerak hemat di Bagian 9.
 
 ```
 ┌──────────────────────────────────────────────────────┐
